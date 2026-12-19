@@ -12,18 +12,18 @@ I'm building practical software projects while developing a strong foundation in
 
 ## Technologies
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
 ## Selected projects
 
 | Project | Focus |
 | --- | --- |
-| [ExpenseTrackr](https://github.com/Zeeshan023Baig/ExpenseTrackr) | Expense tracking · JavaScript |
+| [ExpenseTrackr](https://github.com/Zeeshan023Baig/ExpenseTrackr) | Full-stack expense dashboard · JavaScript, Node.js, MySQL |
 | [Weather Report](https://github.com/Zeeshan023Baig/weather-report) | Real-time weather data · Java Swing & MySQL |
-| [Library Management](https://github.com/Zeeshan023Baig/Library-Management) | Library management system · Java |
-| [StoryWeave](https://github.com/Zeeshan023Baig/StoryWeave) | Python application development |
-| [Harmonics](https://github.com/Zeeshan023Baig/harmonics) | Notebook-based exploration · Jupyter |
-| [Cats & Dogs](https://github.com/Zeeshan023Baig/cats-dogs) | Python project |
+| [Library Management](https://github.com/Zeeshan023Baig/Library-Management) | Library catalog and CRUD operations · Java Servlets, JSP, MySQL |
+| [StoryWeave](https://github.com/Zeeshan023Baig/StoryWeave) | Generative AI educational platform · Python, Streamlit, LLMs |
+| [Harmonics](https://github.com/Zeeshan023Baig/harmonics) | Electrical signal classification · Python, Jupyter, five ML models |
+| [Cats & Dogs](https://github.com/Zeeshan023Baig/cats-dogs) | ResNet image classification · PyTorch, Grad-CAM, Gradio |
 
 ## Beyond the code
 
