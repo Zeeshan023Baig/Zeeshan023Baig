@@ -1,4 +1,4 @@
-# Hi, I'm Zeeshan Baig
+# Hi, I'm O Zeeshan Baig
 
 **Aspiring Software Engineer · Software Development & Data Science**
 
